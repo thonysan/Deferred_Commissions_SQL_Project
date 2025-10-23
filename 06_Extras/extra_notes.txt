@@ -1,0 +1,76 @@
+========================================================
+06_Extras
+Professional Notes & Drafts – Anthony Navarro
+========================================================
+
+# 1. Career Overview
+Senior Accountant & Controller with a strong background in financial reporting, payroll accounting, and automation. Experienced in IFRS, GAAP, and SOX compliance within multinational environments (Amazon, Thomson Reuters).  
+Currently focused on integrating data analytics, AI, and process automation into finance operations — aiming to transition toward hybrid roles in finance automation, business intelligence, or revenue operations.
+
+---
+
+# 2. Resume Tailoring Notes
+## For Finance / Accounting Roles:
+- Financial reporting, reconciliations, and internal controls.
+- IFRS / GAAP compliance, audit support, and variance analysis.
+- Deferred revenue, commissions, and SaaS accounting.
+
+## For Payroll / HR Tech Roles:
+- Payroll processing for 18,000+ employees.
+- Automation of payroll quality controls (QA dashboards, RPA).
+- Vendor management and regional payroll compliance (LATAM).
+
+## For Data & Automation Roles:
+- Power BI dashboards and DAX modeling.
+- Power Automate and VBA workflows.
+- SQL querying, data transformation, and reconciliation.
+- Finance data pipelines and visualization.
+
+## For Consulting / Process Improvement:
+- Process optimization and internal control frameworks.
+- ERP migration (QuickBooks → Xero, SAP, NetSuite).
+- Cross-functional automation initiatives with CFO and Audit teams.
+
+---
+
+# 3. Tools & Technical Proficiency
+QuickBooks (Advanced), Xero (Advanced), SAP (Intermediate), NetSuite (Intermediate),  
+Excel (Advanced / VBA / Power Query / Power Pivot), Power BI (Advanced), Power Automate (Advanced),  
+SQL (Beginner–Intermediate), Workday, PeopleSoft, Thera, SharePoint,  
+Python (Beginner – Data Analysis focus).
+
+---
+
+# 4. Key Achievements (Raw Notes)
+- Automated deferred commission amortization process using Excel VBA and Power BI (↓ 40% manual workload).  
+- Built AI-driven revenue dashboard for CFO variance analysis and forecasting.  
+- Managed accounting reconciliations for AR, AP, Fixed Assets, Accruals, Provisions, Cash, and Deferred Revenue.  
+- Led payroll QA for 18,000+ employees; implemented automation for metrics tracking and issue resolution.  
+- Supported migration from QuickBooks to Xero across portfolio companies.  
+- Collaborated with PwC auditors to ensure SOX compliance and explain end-to-end commission processes.
+
+---
+
+# 5. Ongoing Development
+- **Python for Data Analysts** – In progress  
+- **Advanced SQL (Expert Level)** – In progress  
+- **Portuguese Language Training** – In progress  
+
+Planned Certifications:
+- Power BI Data Analyst Associate (Microsoft)
+- Lean Six Sigma Green Belt
+- AI in Finance (Coursera or LinkedIn Learning)
+
+---
+
+# 6. Future Career Goals
+- Transition toward Finance Automation, Revenue Operations, or BI-focused finance roles.  
+- Lead process improvement and automation projects at a regional or global level.  
+- Build a personal portfolio showcasing financial dashboards and automation use cases.
+
+---
+
+
+========================================================
+End of File
+========================================================
